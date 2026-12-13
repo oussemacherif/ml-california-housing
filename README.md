@@ -29,3 +29,5 @@ Puis *Run All* (environ 10 minutes sur un seul cœur). `housing.csv` doit rester
 ## Source des données
 
 Pace, R. K. & Barry, R. (1997), *Sparse Spatial Autoregressions*, Statistics & Probability Letters, 33(3). Version distribuée par A. Géron : https://github.com/ageron/handson-ml2/tree/master/datasets/housing
+
+🌐 **Tous les détails du projet** (rapport, présentation, résultats) : https://ml-california-housing.netlify.app/
